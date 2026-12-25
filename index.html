@@ -1,13 +1,52 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portfolio</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+
+        <title>Andrea Battista</title>
+        <meta
+            name="description"
+            content="Andrea Battista's portfolio: projects, knowledge and contacts."
+        />
+        <meta name="author" content="Bate" />
+        <meta name="color-scheme" content="light dark" />
+
+        <link
+            id="favicon"
+            rel="icon"
+            type="image/png"
+            href="/favicon-light.png"
+        />
+        <link rel="canonical" href="https://bullbatti.github.io/portfolio/" />
+
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Andrea BAttista" />
+        <meta
+            property="og:description"
+            content="My projects, knowledge and how to contact me."
+        />
+        <meta
+            property="og:url"
+            content="https://bullbatti.github.io/portfolio/"
+        />
+        <meta
+            property="og:image"
+            content="https://bullbatti.github.io/portfolio/og-image.png"
+        />
+
+        <script>
+            const saved = localStorage.getItem("bbp-theme") || "system";
+            const dark =
+                saved === "dark" ||
+                (saved === "system" &&
+                    matchMedia("(prefers-color-scheme: dark)").matches);
+            document.documentElement.classList.toggle("dark", dark);
+        </script>
+    </head>
+    <body>
+        <div id="root"></div>
+        <script type="module" src="/src/main.tsx"></script>
+    </body>
 </html>
