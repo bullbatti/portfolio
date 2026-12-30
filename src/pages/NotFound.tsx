@@ -1,5 +1,5 @@
-import lightImage from "@/assets/not-found-light.png";
-import darkImage from "@/assets/not-found-dark.png";
+import lightImage from "@/assets/not-found/not-found-light.png";
+import darkImage from "@/assets/not-found/not-found-dark.png";
 import HeroSection from "@/components/common/HeroSection";
 
 export default function NotFound() {
