@@ -31,12 +31,12 @@ export default function Header() {
                     <img
                         src={logoLight}
                         alt="Il tuo nome"
-                        className="h-6 w-auto dark:hidden"
+                        className="h-12 w-auto dark:hidden"
                     />
                     <img
                         src={logoDark}
                         alt="Il tuo nome"
-                        className="hidden h-6 w-auto dark:block"
+                        className="hidden h-12 w-auto dark:block"
                     />
                 </a>
 

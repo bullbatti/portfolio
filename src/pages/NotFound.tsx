@@ -1,4 +1,5 @@
-import homeImage from "@/assets/not-found.png";
+import lightImage from "@/assets/not-found-light.png";
+import darkImage from "@/assets/not-found-dark.png";
 import HeroSection from "@/components/common/HeroSection";
 
 export default function NotFound() {
@@ -12,8 +13,8 @@ export default function NotFound() {
                     label: "Home",
                     to: "/",
                 }}
-                imageLight={homeImage}
-                imageDark={homeImage}
+                imageLight={lightImage}
+                imageDark={darkImage}
                 imageAlt="Me"
             />
         </>
