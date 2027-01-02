@@ -27,7 +27,7 @@ export default function Header() {
     return (
         <header className="sticky top-0 z-40 border-b bg-background">
             <div className="mx-auto flex h-16 max-w-4xl items-center justify-between md:justify-center px-4 gap-4">
-                <a href="/" className="text-lg font-semibold" onClick={() => document.getElementById('home')?.scrollIntoView()}>
+                <NavLink to="/" className="text-lg font-semibold" onClick={() => document.getElementById('home')?.scrollIntoView()}>
                     <img
                         src={logoLight}
                         alt="Il tuo nome"
@@ -38,7 +38,7 @@ export default function Header() {
                         alt="Il tuo nome"
                         className="hidden h-14 w-auto dark:block"
                     />
-                </a>
+                </NavLink>
 
                 <div className="flex items-center gap-3">
                     <nav className="hidden gap-3 md:flex">
