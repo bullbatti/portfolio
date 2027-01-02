@@ -1,8 +1,10 @@
 import HeroSection from "@/components/common/HeroSection";
-import homeLightImage from '@/assets/home/home-light.png'
-import homeDarkImage from '@/assets/home/home-dark.png'
-import aboutLightImage from '@/assets/about/about-light.png'
-import aboutDarkImage from '@/assets/about/about-dark.png'
+
+// images
+import homeLightImage from '@/assets/home/home-light.webp'
+import homeDarkImage from '@/assets/home/home-dark.webp'
+import aboutLightImage from '@/assets/about/about-light.webp'
+import aboutDarkImage from '@/assets/about/about-dark.webp'
 
 export default function Home() {
     return (

@@ -93,11 +93,17 @@ export default function HeroSection({
             <img
                 src={imageLight}
                 alt={imageAlt}
+                loading="eager"
+                fetchPriority="high"
+                decoding="async"
                 className="mx-auto mt-10 h-[50svh] w-full max-w-5xl object-contain dark:hidden"
             />
             <img
                 src={imageDark}
                 alt={imageAlt}
+                loading="eager"
+                fetchPriority="high"
+                decoding="async"
                 className="mx-auto mt-10 h-[50svh] w-full max-w-5xl object-contain hidden dark:block"
             />
         </section>

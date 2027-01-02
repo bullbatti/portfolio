@@ -9,8 +9,8 @@ import {
     SheetTitle,
     SheetTrigger,
 } from "@/components/ui/BbpSheet";
-import logoLight from "@/assets/logo-light.png";
-import logoDark from "@/assets/logo-dark.png";
+import logoLight from "@/assets/logo-light.webp";
+import logoDark from "@/assets/logo-dark.webp";
 import { Button } from "../ui/BbpButton";
 import { buttonVariants } from "../ui/BbpButtonVariants";
 import { NavLink } from 'react-router'
@@ -31,12 +31,12 @@ export default function Header() {
                     <img
                         src={logoLight}
                         alt="Il tuo nome"
-                        className="h-12 w-auto dark:hidden"
+                        className="h-14 w-auto dark:hidden"
                     />
                     <img
                         src={logoDark}
                         alt="Il tuo nome"
-                        className="hidden h-12 w-auto dark:block"
+                        className="hidden h-14 w-auto dark:block"
                     />
                 </a>
 
